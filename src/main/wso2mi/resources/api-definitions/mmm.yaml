@@ -1,0 +1,14 @@
+openapi: 3.0.1
+info:
+  title: mmm
+  description: API Definition of mmm
+  version: 1.0.0
+servers:
+- url: http://localhost:8290/mmm
+- url: https://localhost:8253/mmm
+paths:
+  /:
+    get:
+      responses:
+        default:
+          description: Default response

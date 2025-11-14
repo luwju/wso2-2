@@ -1,0 +1,10 @@
+---
+key: "mmm-1.0.0"
+name : "mmm"
+displayName : "mmm"
+description: "mmm"
+version: "1.0.0"
+serviceUrl: "https://{MI_HOST}:{MI_PORT}/mmm"
+definitionType: "OAS3"
+securityType: "BASIC"
+mutualSSLEnabled: false

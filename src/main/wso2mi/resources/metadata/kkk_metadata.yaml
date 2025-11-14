@@ -1,0 +1,10 @@
+---
+key: "kkk-1.0.0"
+name : "kkk"
+displayName : "kkk"
+description: "kkk"
+version: "1.0.0"
+serviceUrl: "https://{MI_HOST}:{MI_PORT}/kkk"
+definitionType: "OAS3"
+securityType: "BASIC"
+mutualSSLEnabled: false
